@@ -1,0 +1,6 @@
+{
+  "name": "Worksheet Refleksi Diri & Guided Healing Tool",
+  "description": "Landing page modern & digital interactive workspace untuk memahami luka masa lalu, overthinking, dan guided healing prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
